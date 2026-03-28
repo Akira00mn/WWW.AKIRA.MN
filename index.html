@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akira.mn | Standoff 2 Gold Shop</title>
+    <style>
+        :root { --primary: #ff416c; --secondary: #ff4b2b; --dark: #0f172a; --card-bg: #1e293b; --accent: #ffd700; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: var(--dark); color: white; text-align: center; line-height: 1.6; }
+        header { background: linear-gradient(135deg, var(--primary), var(--secondary)); padding: 40px 20px; clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); }
+        .container { max-width: 1000px; margin: -20px auto 40px; padding: 0 15px; }
+        
+        .alert-box { background: #fee2e2; color: #b91c1c; padding: 15px; border-radius: 10px; margin-bottom: 20px; font-weight: bold; border-left: 5px solid #ef4444; font-size: 0.9rem; }
+        
+        .payment-card { background: #2d3748; padding: 25px; border-radius: 15px; margin-bottom: 30px; border: 2px solid var(--accent); box-shadow: 0 10px 20px rgba(0,0,0,0.3); text-align: left; }
+        .payment-card h3 { color: var(--accent); margin-top: 0; text-align: center; }
+        .payment-row { display: flex; justify-content: space-between; margin: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 5px; font-size: 0.95rem; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 15px; }
+        .card { background: var(--card-bg); border-radius: 12px; padding: 20px; border: 1px solid rgba(255,255,255,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); }
+        .gold { font-size: 1.3rem; font-weight: bold; color: var(--accent); }
+        .price { display: block; margin: 10px 0; font-size: 1.1rem; color: #fff; }
+        .buy-btn { background: var(--primary); color: white; border: none; padding: 10px; border-radius: 8px; width: 100%; cursor: pointer; font-weight: bold; }
+
+        .footer-info { margin-top: 40px; padding: 30px; background: #1a202c; border-radius: 15px; }
+        .fb-btn { background: #1877f2; color: white; padding: 15px 30px; text-decoration: none; border-radius: 10px; display: inline-block; font-weight: bold; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AKIRA TARIFF 🤯❤️‍🔥</h1>
+    <p>Standoff 2 Gold ID Цэнэглэлт | Мобипинанс 🇲🇳✔️</p>
+</header>
+
+<div class="container">
+    <div class="alert-box">
+        ⚠️ Утгаа зөв явуулаарай! Буруу явуулбал хариуцлага хүлээхгүй болно ⚠️
+    </div>
+
+    <div class="payment-card">
+        <h3>💳 ТӨЛБӨР ШИЛЖҮҮЛЭХ</h3>
+        <div class="payment-row"><b>IBAN Данс:</b> <span>MN970050099106170590</span></div>
+        <div class="payment-row"><b>Монпэй:</b> <span>99477094</span></div>
+        <div class="payment-row"><b>Эзэмшигч:</b> <span>Ц. Чухал-Эрдэнэ</span></div>
+        <div style="background: rgba(255,215,0,0.1); padding: 10px; border-radius: 8px; margin-top: 15px; font-size: 0.85rem;">
+            <b>✍️ Гүйлгээний утга:</b><br>
+            Авах Gold хэмжээ + FB нэр + Утасны дугаар
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card"><div class="gold">100 Gold</div><span class="price">5,000 ₮</span><button class="buy-btn" onclick="order('100')">Захиалах</button></div>
+        <div class="card"><div class="gold">200 Gold</div><span class="price">6,000 ₮</span><button class="buy-btn" onclick="order('200')">Захиалах</button></div>
+        <div class="card"><div class="gold">300 Gold</div><span class="price">7,500 ₮</span><button class="buy-btn" onclick="order('300')">Захиалах</button></div>
+        <div class="card"><div class="gold">400 Gold</div><span class="price">9,000 ₮</span><button class="buy-btn" onclick="order('400')">Захиалах</button></div>
+        <div class="card"><div class="gold">500 Gold</div><span class="price">12,500 ₮</span><button class="buy-btn" onclick="order('500')">Захиалах</button></div>
+        <div class="card"><div class="gold">600 Gold</div><span class="price">14,000 ₮</span><button class="buy-btn" onclick="order('600')">Захиалах</button></div>
+        <div class="card"><div class="gold">700 Gold</div><span class="price">18,000 ₮</span><button class="buy-btn" onclick="order('700')">Захиалах</button></div>
+        <div class="card"><div class="gold">800 Gold</div><span class="price">21,000 ₮</span><button class="buy-btn" onclick="order('800')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,000 Gold</div><span class="price">27,000 ₮</span><button class="buy-btn" onclick="order('1,000')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,100 Gold</div><span class="price">30,000 ₮</span><button class="buy-btn" onclick="order('1,100')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,200 Gold</div><span class="price">33,000 ₮</span><button class="buy-btn" onclick="order('1,200')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,300 Gold</div><span class="price">35,500 ₮</span><button class="buy-btn" onclick="order('1,300')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,400 Gold</div><span class="price">37,000 ₮</span><button class="buy-btn" onclick="order('1,400')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,500 Gold</div><span class="price">40,000 ₮</span><button class="buy-btn" onclick="order('1,500')">Захиалах</button></div>
+        <div class="card"><div class="gold">1,
